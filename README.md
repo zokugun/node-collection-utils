@@ -27,7 +27,7 @@ API Reference
 -------------
 
 ```typescript
-function asLookup<K extends string = string>(keys: K[]): Readonly<Record<K, true>>;
+function asLookup<K extends string = string>(...keys: K[]): Readonly<Record<K, true>>;
 ```
 
 Contributions
